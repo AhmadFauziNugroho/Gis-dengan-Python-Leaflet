@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RSUD Kota Bandung",
+        "kategori": "Kesehatan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.619, -6.914]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Masjid Raya Bandung",
+        "kategori": "Ibadah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.609, -6.921]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMA Negeri 3 Bandung",
+        "kategori": "Pendidikan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.610, -6.892]
+      }
+    }
+  ]
+}
